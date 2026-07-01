@@ -1,0 +1,12 @@
+package com.example.electric_billing.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.example.electric_billing.entity.ElectricityTier;
+
+@Repository
+public interface ElectricityTierRepository extends JpaRepository<ElectricityTier, Long> {
+
+    
+}
